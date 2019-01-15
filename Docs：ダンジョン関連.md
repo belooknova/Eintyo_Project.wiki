@@ -1,4 +1,3 @@
 # ダンジョン関連
-## 基本操作
-### DgGenerator Class
+## DgGenerator Class
 ダンジョンを生成するメソッドを提供します。
