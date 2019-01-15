@@ -1,7 +1,7 @@
-# 東方影隠蝶の仕様
+# # 東方影隠蝶の仕様
 
 勝手に書きこめ書きこめ！！  
-[＜〇＞](https://github.com/belooknova/Eintyo_Project/wiki/test)
+[＜〇＞＜〇＞](https://github.com/belooknova/Eintyo_Project/wiki/test)
  
 ## システム的な仕様
 #### ターン処理
