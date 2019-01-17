@@ -8,4 +8,4 @@
 [・ダンジョン関連](https://github.com/belooknova/Eintyo_Project/wiki/Docs%EF%BC%9A%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E9%96%A2%E9%80%A3)
 
 ## 今月の名言   
-・もう少し努力していればブッタになれたのに  
+・インド人を右へ  
