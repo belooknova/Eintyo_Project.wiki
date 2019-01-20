@@ -11,8 +11,9 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 
 #### 攻撃処理
 `Attack.AttackExec`を呼び出して使います。  
-`AttackSource`にはダメージとデバフ等の情報を保有しています。
-
+`AttackSource`にはダメージとデバフ等の情報を保有しています。   
+  
+例：  
 `Attack attack = GetComponent<Attack>(); `  
 `AttackSource as = new AttackSource();`  
 `StatusData A = new StatusData()`  
@@ -29,9 +30,9 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 
 ----
 ### 最終目的  
-プレイヤーの移動と通常攻撃  
-敵の移動と攻撃の選択  
-攻撃の汎用化→スキルなどにも応用できるようにする。  
+> プレイヤーの移動と通常攻撃  
+> 敵の移動と攻撃の選択  
+> 攻撃の汎用化→スキルなどにも応用できるようにする。  
 
 
 
