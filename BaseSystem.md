@@ -10,7 +10,17 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 
 
 #### 攻撃処理
-メソッド(メソッド名未定)を呼び出して使います。  
+メソッド(メソッド名未定)を呼び出して使います。
+
+`Attack attack = GetComponent<Attack>(); `  
+`AttackSource as = new AttackSource();`  
+`StatusData A = new StatusData()`  
+`StatusData B = new StatusData()`  
+
+`as.SetDamage(A.atk * 4 - B.Def * 2);`  
+`as.Addbuff("POISON");`  
+
+`attack.Attack(as); //攻撃を実行`  
 
 ### ToDoリスト  
 攻撃のシステムを作る。
