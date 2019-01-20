@@ -10,7 +10,8 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 
 
 #### 攻撃処理
-メソッド(メソッド名未定)を呼び出して使います。
+`Attack.AttackExec`を呼び出して使います。  
+`AttackSource`にはダメージとデバフ等の情報を保有しています。
 
 `Attack attack = GetComponent<Attack>(); `  
 `AttackSource as = new AttackSource();`  
@@ -20,7 +21,7 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 `as.SetDamage(A.atk * 4 - B.Def * 2);`  
 `as.Addbuff("POISON");`  
 
-`attack.Attack(as); //攻撃を実行`  
+`attack.AttackExec(as); //攻撃を実行`  
 
 ### ToDoリスト  
 攻撃のシステムを作る。
