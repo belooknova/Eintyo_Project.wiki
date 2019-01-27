@@ -14,15 +14,9 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 `AttackSource`にはダメージとデバフ等の情報を保有しています。   
   
 例：  
-`Attack attack = GetComponent<Attack>(); `  
-`AttackSource as = new AttackSource();`  
-`StatusData A = new StatusData()`  
-`StatusData B = new StatusData()`  
-
-`as.SetDamage(A.atk * 4 - B.Def * 2);`  
-`as.Addbuff("POISON");`  
-
-`attack.AttackExec(as); //攻撃を実行`  
+`Attack attack = GetComponent<Attack>();`  
+`skillIndex = 1 //攻撃の番号`  
+`attack.AttackExec(skillIndex); //攻撃を実行`  
 
 #### 移動処理  
 １ターンに一度動ける、現在は実装していないがコスト制にして2回行動出来るようにしたい。  
