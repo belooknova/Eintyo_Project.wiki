@@ -10,9 +10,7 @@ GameManagerのUpDataで遷移状態を指定して動かしています。
 
 
 #### 攻撃処理
-`Attack.AttackExec`を呼び出して使います。  
-`AttackSource`にはダメージとデバフ等の情報を保有しています。   
-  
+`Attack.AttackExec`を呼び出して使います。    
 例：  
 `Attack attack = GetComponent<Attack>();`  
 `skillIndex = 1 //攻撃の番号`  
